@@ -1,0 +1,7 @@
+*.bak
+*.log
+*.json
+*.env
+*password*
+*secret*
+*keystore*
