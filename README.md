@@ -17,3 +17,7 @@ A local Security Operations Center (SOC) and SIEM lab built in **VirtualBox** to
 
 - **Wazuh Threat Hunting Dashboard:** `docs/threat-hunting-dashboard.png`
 - **Index Health & Service Status:** `docs/index-verification.png`
+
+## Verification Screenshots
+- ![Wazuh Verification 1](docs/Screenshot%20from%202026-12-18%2016-16-43.png)
+- ![Wazuh Verification 2](docs/Screenshot%20from%202026-12-18%2016-17-36.png)
